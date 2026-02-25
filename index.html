@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LoomLux | 3D Fashion Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <header class="topbar">
+      <div class="brand">LoomLux</div>
+      <nav>
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cta">Shop Now</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Premium 3D Experience</p>
+        <h1>Modern Cloth Store for Bold Everyday Style</h1>
+        <p class="subtext">
+          Discover curated apparel with immersive visuals, fluid interactions, and luxury-first design.
+        </p>
+        <div class="hero-actions">
+          <button class="primary">Explore Collection</button>
+          <button class="ghost">View Lookbook</button>
+        </div>
+      </section>
+
+      <section id="collection" class="product-grid">
+        <article class="card">
+          <h3>Urban Knit Jacket</h3>
+          <p>Warm texture, sharp silhouette, all-season versatility.</p>
+          <span>$89</span>
+        </article>
+        <article class="card">
+          <h3>Signature Linen Set</h3>
+          <p>Breathable premium linen for elegant daily wear.</p>
+          <span>$124</span>
+        </article>
+        <article class="card">
+          <h3>Neo Street Cargo</h3>
+          <p>Structured comfort with practical pockets and fit.</p>
+          <span>$76</span>
+        </article>
+      </section>
+
+      <section id="about" class="about">
+        <h2>Designed for comfort, crafted for presence.</h2>
+        <p>
+          LoomLux blends high-end fashion and interactive web design to create a storefront that feels alive.
+        </p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <p>support@loomlux.store</p>
+      <p>© 2026 LoomLux. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
